@@ -1,16 +1,15 @@
-## Hi there 👋
 
-<!--
-**sneh25bai10397-lab/sneh25bai10397-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there! I'm [sneh25bai10397-lab] 👋
+Name - Sneh Atulbhai Khanpara
 
-Here are some ideas to get you started:
+### 🎓 Academic Profile
+- **Branch:** [ B.Tech Computer Science & Engineering(artificial intelligence and machine learning )]
+- **Year:** [e.g., First Year]
+- **Institution:** VIT University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎯 Learning Goals
+I hope to learn how to leverage digital tools and professional platforms to build a strong online presence and collaborate effectively on global tech projects.
+
+### 🚀 Connect with Me
+- [LinkedIn](https://www.linkedin.com/in/snehkhanpara/)
+
