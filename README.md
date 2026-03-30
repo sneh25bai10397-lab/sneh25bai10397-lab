@@ -4,7 +4,7 @@ Name - Sneh Atulbhai Khanpara
 
 ### 🎓 Academic Profile
 - **Branch:** [ B.Tech Computer Science & Engineering(artificial intelligence and machine learning )]
-- **Year:** [e.g., First Year]
+- **Year:**  First Year
 - **Institution:** VIT University
 
 ### 🎯 Learning Goals
